@@ -65,8 +65,8 @@ proxies:
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]", server: 104.18.1.1, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]", server: 104.18.0.0, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: minty-poppy-9b96-bec26597.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: minty-poppy-9b96-bec26597.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -113,8 +113,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -151,8 +151,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 📹 油管视频
     type: select
     proxies:
@@ -209,8 +209,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 📲 电报信息
     type: select
     proxies:
@@ -248,8 +248,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 🤖 OpenAi
     type: select
     proxies:
@@ -297,8 +297,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -336,8 +336,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 📢 谷歌FCM
     type: select
     proxies:
@@ -376,8 +376,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -438,8 +438,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 104.18.1.1:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 3
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS] 2
   - name: 🇭🇰 香港节点
     type: url-test
     url: http://www.gstatic.com/generate_204
